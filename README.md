@@ -9,45 +9,45 @@ Admins can manage applications and certificates.
 
 Technologies Used:
 
-   React.js
+   .React.js
 
-   Material UI (MUI)
+   .Material UI (MUI)
 
-   HTML
+   .HTML
 
-   CSS
+   .CSS
 
-   React Router
+   .React Router
 
 *Backend
 
 Technologies Used:
 
-   Node.js
+   .Node.js
 
-   Express.js
+   .Express.js
 
-   SQLite
+   .SQLite
 
-   REST API
+   .REST API
 
-   JSON Web Token (JWT)
+   .JSON Web Token (JWT)
 
-   CORS
+   .CORS
  
 *Database
 
 Technology Used :
 
-   SQLite
+   .SQLite
 
 Tables :
 
-   Applications
+   .Applications
 
-   Certificates
+   .Certificates
 
-   Admins
+   .Admins
 
 
 How the Application Works
@@ -81,14 +81,14 @@ Output
 
 What I Learned
 
-   Frontend and backend integration.
+   .Frontend and backend integration.
 
-   REST API development.
+   .REST API development.
 
-   SQLite database operations.
+   .SQLite database operations.
 
-   JWT authentication.
+   .JWT authentication.
 
-   Full-stack application development.
+   .Full-stack application development.
 
-   Testing and debugging APIs.
+   .Testing and debugging APIs.

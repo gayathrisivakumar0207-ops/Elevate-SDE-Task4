@@ -10,15 +10,15 @@ Technologies Used
 
 *Frontend
 
-1.React.js
+.React.js
 
-2.Material UI (MUI)
+.Material UI (MUI)
 
-3.HTML
+.HTML
 
-4.CSS
+.CSS
 
-5.React Router
+.React Router
 
 *Backend
 
@@ -34,13 +34,13 @@ Technologies Used
 
 *Database
 
-1.SQLite
+-SQLite
 
-2.Applications Table
+-Applications Table
 
-3.Certificates Table
+-Certificates Table
 
-4.Admins Table
+-Admins Table
 
 How the Application Works
 

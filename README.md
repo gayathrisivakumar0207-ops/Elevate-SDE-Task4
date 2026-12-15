@@ -6,60 +6,41 @@ I developed CredVault, a full-stack web application for issuing and verifying ce
 Admins can manage applications and certificates.
 
 
+Technologies Used
+
 *Frontend
 
+1.React.js
 
-Technologies Used:
+2.Material UI (MUI)
 
+3.HTML
 
-   .React.js
+4.CSS
 
-   .Material UI (MUI)
-
-   .HTML
-
-   .CSS
-
-   .React Router
-
+5.React Router
 
 *Backend
 
+1.Node.js
 
-Technologies Used:
+2.Express.js
 
+3.REST API
 
-   .Node.js
+4.JSON Web Token (JWT)
 
-   .Express.js
+5.CORS
 
-   .SQLite
-
-   .REST API
-
-   .JSON Web Token (JWT)
-
-   .CORS
-
- 
 *Database
 
+1.SQLite
 
-Technology Used :
+2.Applications Table
 
+3.Certificates Table
 
-   .SQLite
-
-
-Tables :
-
-
-   .Applications
-
-   .Certificates
-
-   .Admins
-
+4.Admins Table
 
 How the Application Works
 

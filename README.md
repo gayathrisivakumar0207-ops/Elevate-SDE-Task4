@@ -5,9 +5,12 @@ Project Overview
 I developed CredVault, a full-stack web application for issuing and verifying certificates.Citizens can apply for certificates, track their application status, and verify certificates. 
 Admins can manage applications and certificates.
 
+
 *Frontend
 
+
 Technologies Used:
+
 
    .React.js
 
@@ -19,9 +22,12 @@ Technologies Used:
 
    .React Router
 
+
 *Backend
 
+
 Technologies Used:
+
 
    .Node.js
 
@@ -34,14 +40,19 @@ Technologies Used:
    .JSON Web Token (JWT)
 
    .CORS
+
  
 *Database
 
+
 Technology Used :
+
 
    .SQLite
 
+
 Tables :
+
 
    .Applications
 
@@ -69,9 +80,11 @@ How the Application Works
 8.Admin can revoke issued certificates.
 
 
+
 Input
 
    Name,Phone Number,Gender,City,State,Application ID,Certificate ID,Admin username and password
+
 
 
 Output
